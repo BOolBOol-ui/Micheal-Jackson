@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#080808" />
+  <meta name="description" content="A cinematic fan tribute to Michael Jackson — the King of Pop." />
+  <title>Michael Jackson — The King of Pop</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="loader" id="loader"><span class="loader-mark">MJ</span><span class="loader-line"></span><small>THE LEGEND LIVES ON</small></div>
+  <header class="site-header" id="top">
+    <a class="brand" href="#home" aria-label="Michael Jackson home"><span class="brand-mark">MJ</span><span class="brand-name">MICHAEL JACKSON<small>THE KING OF POP</small></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false"><i></i><i></i></button>
+    <nav class="main-nav" id="mainNav">
+      <a href="#home" class="active">Home</a><a href="#gallery">Gallery</a><a href="#eras">Eras</a><a href="#albums">Albums</a><a href="#timeline">Legacy</a><a href="#store">Store</a>
+    </nav>
+    <a class="header-cta" href="#gallery">Explore <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-image"></div><div class="hero-shade"></div><div class="hero-grain"></div>
+      <div class="hero-side-note">THE ARTIST · THE ICON · THE LEGEND</div>
+      <div class="hero-content">
+        <p class="eyebrow reveal"><span></span> A TRIBUTE TO AN ICON</p>
+        <h1 class="hero-title reveal">MICHAEL<br/><em>JACKSON</em></h1>
+        <div class="hero-bottom reveal"><p class="hero-subtitle">THE KING <span>OF</span> POP</p><p class="hero-copy">A legend that changed music, dance<br/>and the world of entertainment forever.</p><a class="round-link" href="#gallery" aria-label="Explore the legend">↓</a></div>
+      </div>
+      <div class="hero-index">01 <span>/</span> 06</div>
+      <div class="hero-caption">A ONCE-IN-A-GENERATION TALENT</div>
+    </section>
+
+    <section class="intro section-pad">
+      <div class="section-kicker reveal">01 / THE LEGACY</div>
+      <div class="intro-grid"><h2 class="display-heading reveal">MORE THAN<br/><em>MUSIC.</em></h2><div class="intro-text reveal"><span class="gold-rule"></span><p>He turned every stage into a world of its own. A visionary performer, a boundary-breaking artist, and a cultural force whose influence continues to move generations.</p><a class="text-link" href="#timeline">DISCOVER HIS STORY <b>↗</b></a></div></div>
+      <div class="intro-stat-row"><div><strong>1958</strong><span>THE BEGINNING</span></div><div><strong>∞</strong><span>THE INFLUENCE</span></div><div><strong>1</strong><span>THE KING OF POP</span></div></div>
+    </section>
+
+    <section class="gallery-section section-pad" id="gallery">
+      <div class="section-heading reveal"><div><div class="section-kicker">02 / THE ARCHIVE</div><h2 class="display-heading">ICONIC <em>FRAMES</em></h2></div><p>A collection of moments, eras and images<br/>that became part of music history.</p></div>
+      <div class="gallery-grid">
+        <button class="gallery-card gallery-large reveal" data-image="https://commons.wikimedia.org/wiki/Special:FilePath/Michael%20Jackson%20(1988).jpg" data-title="The Icon · 1988"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Michael%20Jackson%20(1988).jpg" alt="Michael Jackson in 1988"/><span class="card-number">01</span><span class="gallery-label"><small>THE ICON</small><b>Beyond the spotlight</b></span><span class="expand">↗</span></button>
+        <button class="gallery-card reveal" data-image="https://commons.wikimedia.org/wiki/Special:FilePath/Michael%20Jackson%201983.jpg" data-title="Thriller Era · 1983"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Michael%20Jackson%201983.jpg" alt="Michael Jackson press portrait from 1983"/><span class="card-number">02</span><span class="gallery-label"><small>THRILLER ERA</small><b>A global phenomenon</b></span><span class="expand">↗</span></button>
+        <button class="gallery-card reveal" data-image="https://commons.wikimedia.org/wiki/Special:FilePath/Michael%20Jackson%201984.jpg" data-title="A Historic Moment · 1984"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Michael%20Jackson%201984.jpg" alt="Michael Jackson in 1984"/><span class="card-number">03</span><span class="gallery-label"><small>THE 1980s</small><b>A historic moment</b></span><span class="expand">↗</span></button>
+        <button class="gallery-card gallery-wide reveal" data-image="https://commons.wikimedia.org/wiki/Special:FilePath/Michael%20Jackson%20(21024273069).jpg" data-title="Dangerous World Tour · 1992"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Michael%20Jackson%20(21024273069).jpg" alt="Michael Jackson performing during the Dangerous World Tour"/><span class="card-number">04</span><span class="gallery-label"><small>DANGEROUS WORLD TOUR</small><b>The stage was his universe</b></span><span class="expand">↗</span></button>
+        <button class="gallery-card reveal" data-image="https://commons.wikimedia.org/wiki/Special:FilePath/Jackson%205%201969.jpg" data-title="Jackson 5 · 1969"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Jackson%205%201969.jpg" alt="The Jackson 5 in 1969"/><span class="card-number">05</span><span class="gallery-label"><small>THE BEGINNING</small><b>Jackson 5</b></span><span class="expand">↗</span></button>
+      </div>
+      <p class="image-note">Photography links are served by Wikimedia Commons. See image pages for individual credits and reuse terms.</p>
+    </section>
+
+    <section class="eras-section" id="eras">
+      <div class="eras-backdrop"></div><div class="eras-content section-pad"><div class="section-kicker reveal">03 / THE EVOLUTION</div><h2 class="display-heading reveal">EVERY ERA.<br/><em>AN ICON.</em></h2><p class="eras-lead reveal">A career defined by reinvention. Explore the sounds and visual worlds that shaped a legend.</p>
+        <div class="era-list">
+          <button class="era-item active" data-era="Jackson 5" data-years="1964 — 1975" data-desc="The young performer whose extraordinary voice first captured the world's attention."><span>01</span><b>JACKSON 5</b><small>1964 — 1975</small><i>↗</i></button>
+          <button class="era-item" data-era="Off the Wall" data-years="1979" data-desc="A bold solo statement that brought together disco, funk and pop with effortless style."><span>02</span><b>OFF THE WALL</b><small>1979</small><i>↗</i></button>
+          <button class="era-item" data-era="Thriller" data-years="1982" data-desc="A landmark album and a new visual language for music videos around the world."><span>03</span><b>THRILLER</b><small>1982</small><i>↗</i></button>
+          <button class="era-item" data-era="Bad" data-years="1987" data-desc="A powerful new chapter, filled with unforgettable songs and a confident visual identity."><span>04</span><b>BAD</b><small>1987</small><i>↗</i></button>
+          <button class="era-item" data-era="Dangerous" data-years="1991" data-desc="A daring blend of pop, new jack swing and ambitious world-stage performances."><span>05</span><b>DANGEROUS</b><small>1991</small><i>↗</i></button>
+          <button class="era-item" data-era="HIStory" data-years="1995" data-desc="An expressive and personal era that brought spectacle and storytelling together."><span>06</span><b>HISTORY</b><small>1995</small><i>↗</i></button>
+        </div>
+        <div class="era-detail"><span id="eraYears">1964 — 1975</span><h3 id="eraTitle">Jackson 5</h3><p id="eraDesc">The young performer whose extraordinary voice first captured the world's attention.</p></div>
+      </div>
+    </section>
+
+    <section class="albums-section section-pad" id="albums">
+      <div class="section-heading reveal"><div><div class="section-kicker">04 / THE DISCOGRAPHY</div><h2 class="display-heading">TIMELESS <em>ALBUMS</em></h2></div><p>Records that shaped pop culture<br/>and continue to inspire artists.</p></div>
+      <div class="album-grid">
+        <article class="album-card reveal"><div class="album-art art-off"><span>MICHAEL<br/><b>JACKSON</b></span><small>OFF THE WALL</small><i>1979</i></div><h3>Off the Wall</h3><p>1979 <span>·</span> Studio album</p></article>
+        <article class="album-card reveal"><div class="album-art art-thriller"><span class="album-silhouette">MJ</span><small>THRILLER</small><i>1982</i></div><h3>Thriller</h3><p>1982 <span>·</span> Studio album</p></article>
+        <article class="album-card reveal"><div class="album-art art-bad"><span>BAD</span><small>MICHAEL JACKSON</small><i>1987</i></div><h3>Bad</h3><p>1987 <span>·</span> Studio album</p></article>
+        <article class="album-card reveal"><div class="album-art art-danger"><span>DANGEROUS</span><small>MICHAEL JACKSON</small><i>1991</i></div><h3>Dangerous</h3><p>1991 <span>·</span> Studio album</p></article>
+        <article class="album-card reveal"><div class="album-art art-history"><span>HIStory</span><small>PAST, PRESENT AND FUTURE</small><i>1995</i></div><h3>HIStory</h3><p>1995 <span>·</span> Double album</p></article>
+        <article class="album-card reveal"><div class="album-art art-invincible"><span>INVINCIBLE</span><small>MICHAEL JACKSON</small><i>2001</i></div><h3>Invincible</h3><p>2001 <span>·</span> Studio album</p></article>
+      </div>
+      <p class="album-disclaimer">Album-inspired graphic artwork is used here as a design treatment, not as official album cover reproductions.</p>
+    </section>
+
+    <section class="quote-section"><div class="quote-bg"></div><div class="quote-inner reveal"><span class="quote-mark">“</span><p>THE GREATEST EDUCATION IN THE WORLD IS WATCHING THE MASTERS AT WORK.</p><span class="quote-credit">— A THOUGHT ON ARTISTRY & INSPIRATION</span></div></section>
+
+    <section class="timeline-section section-pad" id="timeline"><div class="section-kicker reveal">05 / THE JOURNEY</div><h2 class="display-heading reveal">A LEGACY IN <em>MOTION</em></h2><div class="timeline">
+      <article class="timeline-item reveal"><span class="timeline-year">1969</span><div class="timeline-dot"></div><div><h3>A Star Is Born</h3><p>The Jackson 5 make their breakthrough, introducing the world to a remarkable young voice.</p></div></article>
+      <article class="timeline-item reveal"><span class="timeline-year">1979</span><div class="timeline-dot"></div><div><h3>A Solo Vision</h3><p><em>Off the Wall</em> establishes Michael as a major solo force with a sound all his own.</p></div></article>
+      <article class="timeline-item reveal"><span class="timeline-year">1982</span><div class="timeline-dot"></div><div><h3>The Thriller Phenomenon</h3><p><em>Thriller</em> becomes a cultural landmark, transforming the scale and ambition of pop music.</p></div></article>
+      <article class="timeline-item reveal"><span class="timeline-year">1987</span><div class="timeline-dot"></div><div><h3>The Bad World</h3><p>A new album and a major world tour bring an unforgettable era to audiences everywhere.</p></div></article>
+      <article class="timeline-item reveal"><span class="timeline-year">1992</span><div class="timeline-dot"></div><div><h3>Dangerous on Tour</h3><p>The Dangerous World Tour showcases the scale, precision and theatrical power of his live performances.</p></div></article>
+      <article class="timeline-item reveal"><span class="timeline-year">2001</span><div class="timeline-dot"></div><div><h3>Invincible</h3><p>A new studio album marks another chapter in an ever-evolving musical legacy.</p></div></article>
+    </div></section>
+
+    <section class="store-section section-pad" id="store"><div class="section-heading reveal"><div><div class="section-kicker">06 / FAN COLLECTION</div><h2 class="display-heading">THE FAN <em>EDIT</em></h2></div><p>Concept merchandise inspired by<br/>the style and spirit of the eras.</p></div><div class="store-grid">
+      <article class="product-card reveal"><div class="product-visual product-tee"><span class="product-tag">FAN CONCEPT</span><div class="tee-shape"><b>MJ</b><small>LEGEND</small></div><button class="add-cart" data-product="King of Pop Tee" data-price="24">ADD TO BAG <span>+</span></button></div><div class="product-info"><h3>King of Pop Tee</h3><span>$24</span></div></article>
+      <article class="product-card reveal"><div class="product-visual product-poster"><span class="product-tag">FAN CONCEPT</span><div class="poster-shape"><small>THE</small><b>KING<br/>OF POP</b><i>MJ</i></div><button class="add-cart" data-product="The Legend Poster" data-price="18">ADD TO BAG <span>+</span></button></div><div class="product-info"><h3>The Legend Poster</h3><span>$18</span></div></article>
+      <article class="product-card reveal"><div class="product-visual product-hoodie"><span class="product-tag">FAN CONCEPT</span><div class="hoodie-shape"><b>JACKSON</b><small>EST. 1958</small></div><button class="add-cart" data-product="Legacy Hoodie" data-price="48">ADD TO BAG <span>+</span></button></div><div class="product-info"><h3>Legacy Hoodie</h3><span>$48</span></div></article>
+    </div><p class="store-note">Demo storefront only. Products are fictional design concepts and are not official Michael Jackson merchandise. No payment is collected.</p></section>
+
+    <section class="final-cta"><div class="final-cta-bg"></div><div class="final-cta-content reveal"><span class="section-kicker">THE MUSIC NEVER STOPS</span><h2>FOREVER<br/><em>THE KING.</em></h2><a href="#top" class="outline-button">BACK TO THE TOP <span>↑</span></a></div></section>
+  </main>
+
+  <footer class="footer"><a class="brand" href="#home"><span class="brand-mark">MJ</span><span class="brand-name">MICHAEL JACKSON<small>THE KING OF POP</small></span></a><p>An independent, unofficial fan tribute. Not affiliated with Michael Jackson's estate or representatives.</p><div class="footer-bottom"><span>© <span id="year"></span> MJ FAN EXPERIENCE</span><span>CREATED WITH RESPECT FOR THE LEGACY</span><a href="#home">BACK TO TOP ↑</a></div></footer>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true"><button class="lightbox-close" id="lightboxClose" aria-label="Close image">×</button><img id="lightboxImage" alt=""/><p id="lightboxCaption"></p></div>
+  <aside class="cart-panel" id="cartPanel" aria-hidden="true"><div class="cart-head"><div><small>YOUR SELECTION</small><h3>Fan Bag <span id="cartCount">0</span></h3></div><button id="cartClose" aria-label="Close cart">×</button></div><div class="cart-items" id="cartItems"><p class="cart-empty">Your bag is waiting for a little magic.</p></div><div class="cart-total"><span>SUBTOTAL</span><strong id="cartTotal">$0</strong></div><button class="checkout-demo" id="checkoutDemo">DEMO CHECKOUT</button><small class="cart-disclaimer">Demo only — no real purchase or payment.</small></aside>
+  <div class="cart-backdrop" id="cartBackdrop"></div>
+  <button class="cart-fab" id="cartOpen" aria-label="Open shopping bag">BAG <span id="fabCount">0</span></button>
+  <button class="back-top" id="backTop" aria-label="Back to top">↑</button>
+  <script src="script.js"></script>
+</body>
+</html>
